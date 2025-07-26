@@ -1,0 +1,99 @@
+Develop a Contact Manager app using both Class Components and Functional Components. The app should allow users to:
+
+View a list of contacts
+
+Add a new contact
+
+Edit a contact
+
+Delete a contact
+
+Search contacts
+
+Theme toggle (light/dark)
+
+Persist data in localStorage
+
+Features to Implement (Topic-Wise)
+ 1. Components (Class + Functional)
+Create:
+
+Header (Functional)
+
+Footer (Functional)
+
+AddContact (Class)
+
+EditContact (Functional)
+
+ContactCard (Functional)
+
+ContactList (Class)
+
+ 2. Props & State
+Pass props to ContactCard (name, email, id)
+
+Maintain contact list using this.state (in class) and useState (in functional)
+
+ 3. Forms and Input Handling
+Controlled form to add/edit contact
+
+Validation: Name and Email are required
+
+Show inline error if fields are empty
+
+ 4. Routing (React Router DOM v6)
+Set up these routes:
+
+/ → Contact list
+
+/add → Add new contact
+
+/edit/:id → Edit contact by ID
+
+/search → Search results
+
+ 5. useEffect + Class Lifecycle
+In class component (ContactList), use componentDidMount to load data
+
+In functional component, use useEffect to:
+
+Sync with localStorage
+
+Auto-focus search input
+
+ 6. useRef & useMemo
+Use useRef to focus on the search input
+
+Use useMemo to memoize filtered contact list (for search)
+
+ 7. Context API (Bonus)
+ThemeContext:
+
+Light and dark modes
+
+Toggle with a button in the header
+
+Apply theme globally
+
+ 8. Local Storage Integration
+Store contact data in localStorage
+
+Load data from localStorage on app load :
+
+
+Folder stucture create like this :-
+
+
+/src
+ ├── components/
+ │    ├── Header.jsx
+ │    ├── Footer.jsx
+ │    ├── ContactList.jsx
+ │    ├── ContactCard.jsx
+ │    ├── AddContact.jsx
+ │    └── EditContact.jsx
+ ├── context/
+ │    └── ThemeContext.js
+ ├── App.js
+ ├── index.js

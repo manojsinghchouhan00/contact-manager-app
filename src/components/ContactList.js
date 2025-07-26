@@ -1,5 +1,6 @@
 import React, { Component } from "react";
 import { FaEdit, FaTrash, FaUser, FaEnvelope } from "react-icons/fa";
+import { Link } from "react-router-dom";
 
 class ContactList extends Component {
   constructor(props) {
@@ -19,9 +20,9 @@ class ContactList extends Component {
     localStorage.setItem("contacts", JSON.stringify(contacts));
   };
 
-  handleEdit = (id) => {
-    window.location.href = `/edit/${id}`;
-  };
+  // handleEdit = (id) => {
+  //   window.location.href = `/edit/${id}`;
+  // };
 
   render() {
     return (
@@ -45,9 +46,9 @@ class ContactList extends Component {
               <div className="card-buttons">
                 <button
                   className="edit-btn"
-                  onClick={() => this.handleEdit(contact.id)}
+                  // onClick={() => this.handleEdit(contact.id)}
                 >
-                  <FaEdit /> Edit
+                 <Link to={`/edit/${id}`}> <FaEdit />Edit</Link> 
                 </button>
                 <button
                   className="delete-btn"

@@ -48,7 +48,7 @@ class ContactList extends Component {
                   className="edit-btn"
                   // onClick={() => this.handleEdit(contact.id)}
                 >
-                 <Link to={`/edit/${id}`}> <FaEdit />Edit</Link> 
+                 <Link to={`/edit/${contact.id}`}> <FaEdit />Edit</Link> 
                 </button>
                 <button
                   className="delete-btn"
